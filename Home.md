@@ -11,3 +11,5 @@ Here are the resources I have gathered so far to develop some POCs for each part
 
 ## Cardboard VR
  - [get started](https://developers.google.com/vr/android/get-started)
+## Hardware
+ - [homido](https://www.lecardboard.com/homido/) - 69euros
