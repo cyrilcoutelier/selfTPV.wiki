@@ -15,3 +15,4 @@ Here are the resources I have gathered so far to develop some POCs for each part
 
 ## Hardware
  - [homido](https://www.lecardboard.com/homido/) - 69euros
+ - [cardboard v2](http://www.imcardboard.com/cardboard-v2-0.html) - 15euros
